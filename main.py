@@ -2,7 +2,7 @@
 '''
 To jest bylejaki program w Pythonie do ilustracji działania Gita.
 
-Autor: Vladyslav Kravchul
+Autor: Vladyslav Kravchuk
 '''
 
 import numpy as np
